@@ -1,0 +1,111 @@
+(footprint "CLK_16MHz-EClipTek"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SolderPad and footprint for the CLK_16MHz-EClipTek")
+	(tags "16MHz")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7686fa56-556c-4b22-a87a-1f8eaaa58136")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "CLK_16MHz"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7c71b8ee-1738-4abb-ae81-78ce6bb3a5a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4950fea-2720-435e-bf60-9ee132b54d54")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "826b2d0f-0b3f-437f-88dd-fa72dfe71d18")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.5 3.5)
+		(end 2.5 10.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bdf0a745-db80-45ad-a607-90314ca38cda")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "621a4734-5fb8-4d37-b26c-040e8dfbafd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2 4.5)
+		(size 2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "9386222d-e8d9-4ae4-8825-80236734a929")
+	)
+	(pad "2" smd roundrect
+		(at -2 9.5)
+		(size 2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "5aaa9b4f-37e9-4f86-8cf4-af68abc22275")
+	)
+	(pad "3" smd roundrect
+		(at 1.81 4.5)
+		(size 2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f60aef82-d88a-4d34-9a8a-2431b1a33a39")
+	)
+	(pad "4" smd roundrect
+		(at 1.81 9.5)
+		(size 2 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "ef03a450-2829-43b4-bf8a-eabaeb37b5b4")
+	)
+	(embedded_fonts no)
+)
